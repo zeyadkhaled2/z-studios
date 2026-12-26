@@ -31,7 +31,7 @@ Audio and video processing takes place on your PC. Z Studios does not require an
 
 ## Usage and support
 
-Z Studios is intended to be free to use, including for creating and monetizing your own audio or video outputs. The application itself is closed-source and may not be resold or redistributed by users, subject to the applicable terms and separate third-party licenses. Official release-specific terms and third-party notices will accompany the downloadable package. Support and future updates are not guaranteed.
+Z Studios is intended to be free to use, including for creating and monetizing your own audio or video outputs. The application itself is closed-source and may not be resold or redistributed by users, subject to the applicable terms and separate third-party licenses. See the [Z Studios freeware usage terms](USAGE-TERMS.txt). Applicable third-party notices and source materials will accompany the downloadable package. Support and future updates are not guaranteed.
 
 Report reproducible bugs through GitHub Issues; see [security and safe reporting](SECURITY.md) before sharing any diagnostic information. Never upload private recordings.
 
