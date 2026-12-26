@@ -1,0 +1,47 @@
+Z Studios Freeware License
+
+Copyright (c) 2026 Ziad Khaled. All rights reserved.
+
+These terms apply to the proprietary Z Studios application and its project-authored
+materials, in releases distributed by the copyright owner. They do not license
+third-party components or change rights already granted under other licenses.
+
+1. Free use. You may install and use a lawfully obtained release of Z Studios,
+   at no charge, for personal or commercial end use, including professional work,
+   business use, and creating monetized audio and video content. You may make
+   reasonable backup copies for your own use. This license grants no right to
+   obtain or redistribute the private Z Studios source code. You keep your
+   rights in your recordings and output; Z Studios claims no ownership of them.
+   You are responsible for having the necessary rights to your input and use.
+
+2. Distribution and brand. Without separate written permission from the owner,
+   you may not sell, sublicense, repackage, or redistribute the proprietary
+   Z Studios application or its proprietary materials (including modified
+   copies), whether for a fee or free of charge. You may freely share the official
+   download link. Do not remove copyright or license notices. No trademark or
+   branding license is granted; ordinary truthful references to Z Studios are
+   permitted as applicable law allows. These restrictions do not restrict your
+   commercial use of the application itself or your own resulting content.
+
+3. Third-party rights. Third-party components remain subject to their respective
+   licenses. Nothing in these terms limits any rights under those licenses or
+   mandatory applicable law, including rights to obtain corresponding source,
+   modify, redistribute or replace LGPL-covered libraries, relink and run the
+   combined work with compatible modified libraries, and reverse engineer the
+   combined work for debugging those library modifications. The applicable
+   third-party license controls in case of conflict. See the accompanying legal
+   notices and corresponding source/replacement materials.
+
+4. Future releases. The owner may offer separately licensed paid or free features
+   or releases in the future. Your right to keep using a lawfully obtained release
+   under these terms does not expire or become paid merely because new versions,
+   features, pricing, or distribution arrangements change. This license applies
+   prospectively; it does not revoke or change rights previously granted to any
+   recipient under a different license.
+
+5. Warranty. To the extent permitted by applicable law, the software is provided
+   AS IS, without express or implied warranties, including merchantability,
+   fitness for a particular purpose and non-infringement. To the extent permitted
+   by law, the copyright owner is not liable for damages arising from the use or
+   inability to use the software. Nothing excludes rights or liability that
+   cannot lawfully be excluded or limited.
