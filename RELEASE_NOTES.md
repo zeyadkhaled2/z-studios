@@ -1,6 +1,13 @@
 # Release notes
 
-No public application release is available yet. Once the first verified Windows package is published, its official GitHub Release will contain the version, release status and date, download assets and checksums, system requirements, changes, known issues, installation/upgrade instructions, and applicable release-specific terms and third-party notices/source-information.
+## 2.2.0 — Public Beta 1 (December 27, 2026)
+
+**[Download Windows x64 installer and read the full release notes](https://github.com/zeyadkhaled2/z-studios/releases/tag/v2.2.0-beta.1)**
+
+- Free proprietary desktop audio and video speech enhancement, with local CPU processing, simple modes and optional advanced controls.
+- Windows 10 22H2 / Windows 11 x64. The 23.5 MiB unsigned installer requires approximately 269 MiB of direct, checksum-verified upstream downloads at first setup; local processing works offline afterwards.
+- Same-host isolated install, WAV and MP4, media integrity, and uninstall verification passed. Separate clean-device and optional NVIDIA validation remain outstanding.
+- Check SHA256SUMS.txt before installing. Third-party license notices and source materials are listed in the release; the application source remains private.
 
 ## Release note format (for future releases)
 
@@ -14,4 +21,4 @@ No public application release is available yet. Once the first verified Windows 
 - Code-signing/SmartScreen status
 - Usage terms, third-party notices and corresponding-source information as applicable
 
-This file is a template and availability notice, not an announcement of a release.
+
